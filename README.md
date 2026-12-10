@@ -41,6 +41,12 @@ The summary command reports prespecified contrasts of within-block means and per
 
 A two-dimensional angle cannot independently measure tissue water pressure, salinity or three-dimensional curvature.
 
+## Cite
+
+Haddad H. (2026). Shoot Angle v0.1.0 [Software]. Oasis Agritech. https://doi.org/10.5281/zenodo.25072115
+
+This DOI always resolves to the latest archived version.
+
 ## Licensing
 
 Software is licensed under the MIT license in [LICENSE](LICENSE). Documentation and example data are licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Third-party publications retain their own rights.
