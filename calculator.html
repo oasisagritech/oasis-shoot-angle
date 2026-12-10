@@ -1,0 +1,25 @@
+<!doctype html><html lang=en><meta charset=utf-8><meta name=viewport content=width=device-width><title>Shoot Angle calculator</title><main><h1>Shoot Angle</h1><section><h2>Try a measurement</h2><p>Pixel coordinates in a plumb-aligned image. Choose the basal point first. Reference angle uses the same signed convention from vertical in degrees (−180 to 180). The starting values are synthetic. Calculations run on this device.</p><form id="measurement-form"><label>Basal point x (px)<input type="number" step="any" required value="10"></label><label>Basal point y (px)<input type="number" step="any" required value="100"></label><label>Tip x (px)<input type="number" step="any" required value="30"></label><label>Tip y (px)<input type="number" step="any" required value="80"></label><label>Reference angle (degrees)<input type="number" step="any" required value="43"></label><button type="submit">Calculate</button><output aria-live="polite"></output></form></section><script>function requireValue(valid) {
+  if (!valid) throw new Error("Check input ranges, counts and units.");
+}
+function calculate(values) {
+    requireValue(values.every(Number.isFinite));
+    const [bx, by, tx, ty, reference] = values;
+    requireValue((bx !== tx || by !== ty) && Math.abs(reference) <= 180);
+    const angle = Math.atan2(tx - bx, by - ty) * 180 / Math.PI;
+    return [angle, Math.abs(((angle - reference + 540) % 360) - 180)];
+}
+const form = document.querySelector("#measurement-form");
+const output = form.querySelector("output");
+function update() {
+  try {
+    const values = Array.from(form.querySelectorAll("input"), input => input.valueAsNumber);
+    const result = calculate(values);
+    requireValue(result.every(Number.isFinite));
+    output.textContent = result.map((n, i) => ["Signed tip angle (degrees)", "Absolute error (degrees)"][i] + " = " + Number(n.toPrecision(6))).join("\n");
+  } catch (error) {
+    output.textContent = error.message;
+  }
+}
+form.addEventListener("submit", event => { event.preventDefault(); update(); });
+form.addEventListener("input", () => { output.textContent = "Calculate to update the result."; });
+update();</script></main></html>
