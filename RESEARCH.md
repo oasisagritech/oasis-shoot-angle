@@ -24,15 +24,15 @@ An upward-growing shoot can respond both to gravity and to its own curvature. A 
 
   Cellular observations concern statolith motion. The camera kit measures the final organ response at a much larger scale. [Source](https://pubmed.ncbi.nlm.nih.gov/29712863/)
 
-- **Time scales that control the tropic response of shoots.** 
+- **Revealing the hierarchy of processes and time-scales that control the tropic response of shoots to gravi-stimulations.** Chauvet, Moulia, Legué, Forterre, Pouliquen · Journal of Experimental Botany · 2019
 
-  Transient and sustained stimuli produce different response trajectories. Preserve tilt onset time and duration. [Source](https://academic.oup.com/jxb/article/70/6/1955/5420653)
+  Transient and sustained stimuli produce different response trajectories. Preserve tilt onset time and duration. [Source](https://doi.org/10.1093/jxb/erz027)
 
-- **KymoRod, Quantitative Plant software catalogue.** 
+- **KymoRod, Quantitative Plant software catalogue.**
 
   An established option for tracing growth and curvature from an image sequence in a later full-centreline comparison. [Source](https://www.quantitative-plant.org/software/kymorod)
 
-- **An integrative model linking statolith position and auxin transport.** 
+- **An Integrative Model of Plant Gravitropism Linking Statoliths Position and Auxin Transport.** Levernier, Pouliquen, Forterre · Frontiers in Plant Science · 2021
 
   A mechanistic modelling reference. Similar tip angles can arise from processes beyond the resolution of a single image. [Source](https://doi.org/10.3389/fpls.2021.651928)
 
@@ -40,7 +40,7 @@ An upward-growing shoot can respond both to gravity and to its own curvature. A 
 
   An open phenotyping workflow provides an option for scaling analysis after agreement with blinded landmarks has been measured. [Source](https://doi.org/10.1002/ppj2.70065)
 
-- **PlantCV morphology workflow.** 
+- **PlantCV morphology workflow.**
 
   A versioned example of image segmentation and skeleton-based measurements. Archive binary masks and landmarks when introducing automated tracing. [Source](https://docs.plantcv.org/en/v3.11.0/morphology_tutorial/)
 
