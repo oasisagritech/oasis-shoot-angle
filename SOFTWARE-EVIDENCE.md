@@ -1,6 +1,6 @@
-# Shoot Angle · software proof of concept
+# Shoot Angle · software checks
 
-15 December 2026 · Oasis software prototype (TRL 3)
+15 December 2026 · Stage: Concept (TRL 2). These are software checks on synthetic data, not a hardware or field result.
 
 **Tested function** — Angle measurement from marked points. All inputs are synthetic.
 

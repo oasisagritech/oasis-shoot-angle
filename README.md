@@ -1,6 +1,6 @@
 # Shoot Angle
 
-**Software prototype (TRL 3)** · Angle measurement from marked points. [Synthetic checks and limits](SOFTWARE-EVIDENCE.md). Hardware and field performance remain unverified.
+**Concept (TRL 2)** · Angle measurement from marked points: software checked on synthetic data only ([checks and limits](SOFTWARE-EVIDENCE.md)). No physical build, real data or field trial yet.
 
 A fixed camera watches a seedling against a plumb line. The operator marks two points near the tip and checks the angle against a blinded reading. The first build can use a phone and an inexpensive stand.
 
@@ -8,7 +8,7 @@ A fixed camera watches a seedling against a plumb line. The operator marks two p
 
 ## Current evidence
 
-Research instrument with an offline analysis tool tested on synthetic records. Hardware calibration, plant observations and independent field trials are pending. The fixture values demonstrate the calculations.
+Research instrument concept with an offline analysis tool tested on synthetic records. Hardware calibration, plant observations and independent field trials are pending. The fixture values demonstrate the calculations.
 
 ## Assemble the first bench
 

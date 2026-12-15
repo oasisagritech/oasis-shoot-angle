@@ -3,10 +3,12 @@ cff-version: 1.2.0
 message: If you use this work, please cite it as below.
 type: software
 title: 'Shoot Angle: side-view camera measurement of shoot gravitropism'
-abstract: Shoot Angle software prototype for angle measurement from marked points. Two coordinates produced
-  a 45° angle and 2° absolute error against a 43° reference. The browser calculation and Python agreed
-  on 300 generated inputs. Allocation and the separate blocked trial summary ran from the command line.
-  Physical calibration and field validation are pending.
+abstract: 'A fixed side-view camera and plumb line measure the signed tip angle of wheat seedlings at
+  known times after a controlled tray tilt, checked against a physical angle jig and a blinded second
+  reader. The kit holds offline analysis and trial-allocation software, a study protocol, an annotated
+  bibliography and a parts list. It is a research concept: the software has passed automated tests on
+  synthetic data only, and hardware calibration, plant trials and field performance have not been verified.
+  Version 0.2.0 adds published software checks on synthetic data (SOFTWARE-EVIDENCE.md); the stage is still concept.'
 authors:
 - given-names: Hicham
   family-names: Haddad
