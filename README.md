@@ -1,12 +1,14 @@
 # Shoot Angle
 
+**Software prototype (TRL 3)** · Angle measurement from marked points. [Synthetic checks and limits](SOFTWARE-EVIDENCE.md). Hardware and field performance remain unverified.
+
 A fixed camera watches a seedling against a plumb line. The operator marks two points near the tip and checks the angle against a blinded reading. The first build can use a phone and an inexpensive stand.
 
 **How reliably can a side-view camera measure a shoot turning upright after its tray is tilted?** [Product page](https://oasisagritech.org/products/shoot-angle/) · [Study page](https://oasisagritech.org/studies/plant-senses/shoot-angle/) · [Research programme](https://oasisagritech.org/studies/plant-senses/)
 
 ## Current evidence
 
-Research instrument concept with an offline analysis tool tested on synthetic records. Hardware calibration, plant observations and independent field trials are pending. The fixture values demonstrate the calculations.
+Research instrument with an offline analysis tool tested on synthetic records. Hardware calibration, plant observations and independent field trials are pending. The fixture values demonstrate the calculations.
 
 ## Assemble the first bench
 
@@ -43,7 +45,7 @@ A two-dimensional angle cannot independently measure tissue water pressure, sali
 
 ## Cite
 
-Haddad H. (2026). Shoot Angle v0.1.0 [Software]. Oasis Agritech. https://doi.org/10.5281/zenodo.25072115
+Haddad H. (2026). Shoot Angle v0.2.0 [Software]. Oasis Agritech. https://doi.org/10.5281/zenodo.25072115
 
 This DOI always resolves to the latest archived version.
 
