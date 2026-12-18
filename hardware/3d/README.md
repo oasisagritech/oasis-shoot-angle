@@ -6,12 +6,15 @@ Tilting tray, fixed stops and protractor plate. The tray turns on two M4 screws 
 
 Source: `shoot-angle.scad` (OpenSCAD 2021.01 or later). Board and sensor sizes are nominal: measure yours and edit the source before printing.
 
-| File | Size X × Y × Z (mm) |
-|---|---|
-| `stl/tray.stl` | 120 × 70 × 14 |
-| `stl/upright-a.stl` | 70 × 8 × 62 |
-| `stl/upright-b.stl` | 70 × 8 × 62 |
-| `stl/protractor.stl` | 119.9 × 60 × 2 |
+| File | Size X × Y × Z (mm) | Solid volume, before (cm³) | Revision 3 (cm³) | Saved |
+|---|---|---|---|---|
+| `stl/tray.stl` | 120 × 70 × 14 | 37.1 | 31.2 | 16% |
+| `stl/upright-a.stl` | 70 × 8 × 61.99 | 18.0 | 12.9 | 29% |
+| `stl/upright-b.stl` | 70 × 8 × 61.99 | 18.0 | 12.9 | 29% |
+| `stl/protractor.stl` | 119.93 × 59.97 × 2 | 10.9 | 8.3 | 24% |
+| **All** | | 84.1 | 65.2 | 22% |
+
+**Revision 3 (2026-12-18).** Tray: 2.4 mm floor (underside and pivot height unchanged) and walls tapering from 3 to 2.4 mm. Uprights: tapered column filleted into a rounded foot with a pointed window between the pivot and the stop pins. Protractor: open centre with a base bar and three spokes to the plumb-line hub; ticks unchanged. Hole sizes and positions, seats, fits and overall sizes are unchanged (checked with `parts_check.json` and the shared checker); about 22% less plastic overall. Status is unchanged: CAD only, not sliced or printed.
 
 3D view: https://oasisagritech.org/designs/shoot-angle/
 

@@ -1,0 +1,42 @@
+{
+  "tray": {
+    "volume": 37101.0,
+    "bed_area": 8386.1,
+    "overhang": 20.2,
+    "size": [
+      120.0,
+      70.0,
+      14.0
+    ]
+  },
+  "upright-a": {
+    "volume": 18045.8,
+    "bed_area": 531.0,
+    "overhang": 107.4,
+    "size": [
+      70.0,
+      8.0,
+      62.0
+    ]
+  },
+  "upright-b": {
+    "volume": 18045.8,
+    "bed_area": 531.0,
+    "overhang": 107.4,
+    "size": [
+      70.0,
+      8.0,
+      62.0
+    ]
+  },
+  "protractor": {
+    "volume": 10914.1,
+    "bed_area": 5457.1,
+    "overhang": 0.0,
+    "size": [
+      119.93,
+      59.97,
+      2.0
+    ]
+  }
+}
