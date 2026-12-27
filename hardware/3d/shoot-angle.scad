@@ -61,11 +61,11 @@ module protractor() {
   }
 }
 
-if (part == "tray") tray();
-if (part == "upright-a") upright();
-if (part == "upright-b") upright();
-if (part == "protractor") protractor();
-if (part == "all") {
+mat_scale() if (part == "tray") tray();
+mat_scale() if (part == "upright-a") upright();
+mat_scale() if (part == "upright-b") upright();
+mat_scale() if (part == "protractor") protractor();
+mat_scale() if (part == "all") {
   translate([0, 0, 0]) tray();
   translate([0, 90, 0]) upright();
   translate([80, 90, 0]) upright();

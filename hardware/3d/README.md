@@ -16,6 +16,12 @@ Source: `shoot-angle.scad` (OpenSCAD 2021.01 or later). Board and sensor sizes a
 
 **Revision 3 (2026-12-18).** Tray: 2.4 mm floor (underside and pivot height unchanged) and walls tapering from 3 to 2.4 mm. Uprights: tapered column filleted into a rounded foot with a pointed window between the pivot and the stop pins. Protractor: open centre with a base bar and three spokes to the plumb-line hub; ticks unchanged. Hole sizes and positions, seats, fits and overall sizes are unchanged (checked with `parts_check.json` and the shared checker); about 22% less plastic overall. Status is unchanged: CAD only, not sliced or printed.
 
+## Printing
+
+- Stage 1, bench and demo: PLA+, indoors only. It softens at about 55–60 °C: never outdoors or in a barn, and never left in a parked vehicle or closed trunk in a warm climate.
+- Stage 2, field trial, once the geometry is settled: ASA for sun and barns, or PETG for shade. Set `material_profile` to `ASA_FIELD` or `PETG_FIELD` and export again; the STL files are `PLA_BENCH`.
+- Guide: https://oasisagritech.org/designs/print-guide/
+
 3D view: https://oasisagritech.org/designs/shoot-angle/
 
 Licence: CERN-OHL-P-2.0 (hardware).
