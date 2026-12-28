@@ -1,0 +1,71 @@
+# SPDX-FileCopyrightText: 2026 Hicham Haddad (Oasis Agritech)
+# SPDX-License-Identifier: CC-BY-4.0
+#
+# Open Know-How (OKH) manifest, format v2.4 from the Internet of Production Alliance
+# (https://github.com/iop-alliance/OpenKnowHow). It lists, in machine-readable form, where the
+# documentation that DIN SPEC 3105-1 and the OSHWA definition ask for lives in this repository,
+# so that open hardware search engines and reviewers can find it.
+
+okhv = "2.4"
+name = "Shoot Angle"
+repo = "https://github.com/oasisagritech/oasis-shoot-angle"
+version = "0.2.0"
+release = "https://doi.org/10.5281/zenodo.25072115"
+license = "MIT AND CERN-OHL-P-2.0 AND CC-BY-4.0"
+licensor = "Hicham Haddad (Oasis Agritech) <info@oasisagritech.org>"
+organization = "Oasis Agritech"
+function = "A fixed side-view camera and a plumb line measure a wheat seedling turning upright after its tray is tilted, checked against a physical angle jig and a second reader. Research design at technology readiness level 2: not yet field-tested."
+documentation-language = "en"
+technology-readiness-level = "OTRL-2"
+documentation-readiness-level = "ODRL-2"
+publication = "https://doi.org/10.5281/zenodo.25072115"
+readme = "README.md"
+contribution-guide = ".github/CONTRIBUTING.md"
+bom = "parts.csv"
+manufacturing-instructions = "hardware/3d/README.md"
+user-manual = "STUDY.md"
+source = ["hardware/3d/oasis_lib.scad", "hardware/3d/shoot-angle.scad"]
+
+[[image]]
+location = "hardware/3d/preview.png"
+depicts = "Preview of the Shoot Angle design"
+
+[[part]]
+name = "protractor"
+tsdc = "3DP"
+export = ["hardware/3d/stl/protractor.stl"]
+[part.outer-dimensions]
+width = 119.9
+depth = 60.0
+height = 2.0
+
+[[part]]
+name = "tray"
+tsdc = "3DP"
+export = ["hardware/3d/stl/tray.stl"]
+[part.outer-dimensions]
+width = 120.0
+depth = 70.0
+height = 14.0
+
+[[part]]
+name = "upright a"
+tsdc = "3DP"
+export = ["hardware/3d/stl/upright-a.stl"]
+[part.outer-dimensions]
+width = 70.0
+depth = 8.0
+height = 62.0
+
+[[part]]
+name = "upright b"
+tsdc = "3DP"
+export = ["hardware/3d/stl/upright-b.stl"]
+[part.outer-dimensions]
+width = 70.0
+depth = 8.0
+height = 62.0
+
+[[software]]
+release = "https://doi.org/10.5281/zenodo.25072115"
+installation-guide = "README.md"
