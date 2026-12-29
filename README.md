@@ -45,7 +45,7 @@ A two-dimensional angle cannot independently measure tissue water pressure, sali
 
 ## Cite
 
-Haddad H. (2026). Shoot Angle v0.2.0 [Software]. Oasis Agritech. https://doi.org/10.5281/zenodo.25072115
+Haddad H. (2026). Shoot Angle v0.3.0 [Software]. Oasis Agritech. https://doi.org/10.5281/zenodo.25072115
 
 This DOI always resolves to the latest archived version.
 
